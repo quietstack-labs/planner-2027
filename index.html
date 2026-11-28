@@ -50,6 +50,19 @@
   .cta .buy { background:var(--acc); color:#fff; }
   footer { color:var(--muted); font-size:.85rem; text-align:center; padding:24px 0 40px; }
   .price { font-size:1.6rem; font-weight:800; }
+
+  .kit-preview { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin:20px 0 8px; }
+  .kit-preview summary { cursor:pointer; font-weight:700; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .kit-preview summary::-webkit-details-marker { display:none; }
+  .kit-preview summary::after { content:"▾"; font-size:.9rem; color:var(--muted); }
+  .kit-preview[open] summary::after { content:"▴"; }
+  .kit-preview .kp-meta { font-size:.86rem; color:var(--muted); margin:8px 0 10px; }
+  .kit-preview .kp-list { margin:0 0 12px; padding-left:18px; font-size:.88rem; }
+  .kit-preview .kp-list code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:.82rem; }
+  .kit-preview .kp-tabs { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .kit-preview .kp-tabs span { font-size:.78rem; padding:3px 8px; border-radius:999px; border:1px solid var(--line); color:var(--txt); background:var(--bg); }
+  .btn.buy s { opacity:.7; font-weight:500; margin-right:4px; }
+
 </style>
   <script defer src="https://analytics.ratingplay.cc/script.js" data-website-id="f09cc432-5fee-4ad2-9967-1f3184823564"></script>
 </head>
@@ -59,7 +72,7 @@
   <div class="wrap">
     <h1>2027 Life &amp; Money Planner</h1>
     <p>One simple system for your budget, savings, debt, habits and goals: a formula-driven spreadsheet (Excel &amp; Google Sheets) plus an 86-page printable planner.</p>
-    <a class="btn buy" id="buy" href="https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40" data-umami-event="gumroad-click">Get it for $9</a>
+    <a class="btn buy" id="buy" href="https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40" data-umami-event="gumroad-click">Get it — <s>$9</s> $5.40 (40% OFF · CYBER40)</a>
     <a class="btn ghost" href="planner-2027-free-sample-january.pdf" download>Free January sample (PDF)</a>
     <img src="img/cover-1280x720.png" alt="2027 Life & Money Planner cover with a January calendar page and a weekly page" width="1280" height="720">
   </div>
@@ -109,8 +122,20 @@
     <details><summary>Is this financial advice?</summary><p>No. It's an organisation tool; debt and savings figures are planning estimates.</p></details>
   </section>
 
+  <details class="kit-preview" open data-umami-event="kit-preview">
+    <summary>Inspect inside the instant download (planner-2027-v1.0.zip · 6 files)</summary>
+    <p class="kp-meta">Verified ZIP manifest — instant download after Gumroad checkout (20-tab workbook + 86-page A4 &amp; US Letter printable PDFs):</p>
+    <ul class="kp-list">
+      <li><code>planner-2027.xlsx</code> (124.3 KB) — 20 formula-linked tabs for Excel &amp; Google Sheets (zero macros, currency-neutral)</li>
+      <li><code>planner-2027-printable-A4.pdf</code> (240.2 KB) &amp; <code>planner-2027-printable-USLetter.pdf</code> (218.1 KB) — 86-page printable edition</li>
+      <li><code>planner-2027-free-sample-january.pdf</code> (9.5 KB) + <code>README.md</code> + <code>LICENSE.txt</code></li>
+    </ul>
+    <div class="kp-meta" style="margin-bottom:4px">Exact 20 workbook tabs included:</div>
+    <div class="kp-tabs"><span>Start</span><span>Dashboard</span><span>Jan–Dec (12 tabs)</span><span>Savings Goals</span><span>Debt Planner</span><span>Debt Schedule</span><span>Habits</span><span>Net Worth</span><span>Subscriptions</span></div>
+  </details>
+
   <div class="cta">
-    <a class="btn buy" href="https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40" data-buy data-umami-event="gumroad-click">Get the 2027 planner, $9</a>
+    <a class="btn buy" href="https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40" data-buy data-umami-event="gumroad-click">Get the 2027 planner — <s>$9</s> $5.40 (40% OFF · CYBER40)</a>
     <a class="btn" style="color:var(--acc)" href="planner-2027-free-sample-january.pdf" download>or try the free sample first</a>
   </div>
 </main>
